@@ -1,0 +1,7 @@
+#REPLACE FILE6 liga
+#REPLACE liga.File_Number |CI6
+#REPLACE liga.ID |FN6,1
+#REPLACE liga.Nombre |FS6,2
+#REPLACE liga.Pais |FS6,3
+#REPLACE liga.Equipos |FN6,4
+#REPLACE liga.EquiposMax |FN6,5
